@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#121125">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Kirumi · キルミ</title>
+<link rel="stylesheet" href="console.css">
+</head><body>
+<main>
+<header><strong><i></i>KIRUMI</strong><span>キルミ</span><button id="sound" aria-label="Mute sound" aria-pressed="false"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="on" d="M16 8q4 4 0 8M19 4q7 8 0 16"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg></button></header>
+<section id="game"><canvas id="mainCanvas" width="160" height="144" aria-label="Kirumi game"></canvas><div id="loading">Loading Kirumi…</div></section>
+<div id="pad" aria-label="Movement pad"><div></div><b data-dir="Up">▲</b><b data-dir="Left">◀</b><b data-dir="Right">▶</b><b data-dir="Down">▼</b></div>
+<div class="ab"><button data-key="B" aria-label="B, guide or back">B</button><button data-key="A" aria-label="A, play or confirm">A</button></div>
+<div class="menu"><button data-key="Select">SELECT<small>Gallery</small></button><button data-key="Start">START<small>Play / pause</small></button></div>
+<footer>Arrows · Move &nbsp; Z · A &nbsp; X · B &nbsp; Enter · Start &nbsp; Shift · Select</footer>
+</main><aside>Browser saving unavailable</aside>
+<script src="js/binjgb.js"></script><script src="js/script.js"></script><script src="controls.js"></script>
+</body></html>
