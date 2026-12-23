@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rom": "rom/shuffle.gbc",
+  "rom": "rom/burst.gbc",
   "project": {
     "name": "Kirumi",
     "author": "Codex"

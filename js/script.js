@@ -25,7 +25,7 @@ const toBinjgbColorCorrection = (colorCorrection) => {
 };
 
 let webConfig = DEFAULT_WEB_CONFIG;
-const webConfigPromise = fetch("gbstudio.json")
+const webConfigPromise = fetch("gbstudio.json?v=2")
   .then((response) => response.json())
   .catch(() => DEFAULT_WEB_CONFIG);
 

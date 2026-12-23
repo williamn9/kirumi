@@ -67,3 +67,11 @@ document.addEventListener("visibilitychange",()=>{
   else vm.paused=false;
 });
 document.addEventListener("contextmenu",e=>e.preventDefault());
+// Safari can override the viewport zoom limits. Block its native gestures
+// without suppressing individual pointer events on the game controls.
+for (const event of ["gesturestart","gesturechange","gestureend"]) {
+  document.addEventListener(event,e=>e.preventDefault(),{passive:false});
+}
+document.addEventListener("touchmove",e=>{
+  if(e.touches.length>1)e.preventDefault();
+},{passive:false});
